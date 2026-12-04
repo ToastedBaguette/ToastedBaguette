@@ -50,7 +50,7 @@ I'm especially interested in **forward deployed engineering**: building AI produ
 - Pushed to `ToastedBaguette/expense-tracker-bot`
 - Starred `morluto/rea`
 
-_Last synced: 2026-12-03 21:39 UTC_
+_Last synced: 2026-12-04 11:08 UTC_
 <!--END_SECTION:activity-->
 
 ---
