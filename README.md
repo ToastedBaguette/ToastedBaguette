@@ -47,9 +47,8 @@ I'm especially interested in **forward deployed engineering**: building AI produ
 <!--START_SECTION:activity-->
 - Pushed to `ToastedBaguette/expense-tracker-bot`
 - Pushed to `ToastedBaguette/expense-tracker-bot`
-- Pushed to `ToastedBaguette/expense-tracker-bot`
 
-_Last synced: 2026-12-13 09:43 UTC_
+_Last synced: 2026-12-14 10:04 UTC_
 <!--END_SECTION:activity-->
 
 ---
