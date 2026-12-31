@@ -47,7 +47,7 @@ I'm especially interested in **forward deployed engineering**: building AI produ
 <!--START_SECTION:activity-->
 - Pushed to `ToastedBaguette/claimmind-case-study`
 
-_Last synced: 2026-12-30 02:52 UTC_
+_Last synced: 2026-12-31 02:52 UTC_
 <!--END_SECTION:activity-->
 
 ---
